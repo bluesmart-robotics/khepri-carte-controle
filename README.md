@@ -1,3 +1,7 @@
+<!-- boardrepo-badge:v1 -->
+[![View on BoardRepo](https://boardrepo.com/badge/github.svg?v=2)](https://boardrepo.com/b/e3df8334-173a-4f06-873d-76f7356cbad0?ref=github-readme)
+<!-- /boardrepo-badge:v1 -->
+
 # Carte de contrôle — BSR flight power module (KHEPRI)
 
 Carte « cerveau » de l'instrument de tableau de bord KHEPRI (motorisation,
